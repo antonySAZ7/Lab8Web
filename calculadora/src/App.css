@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #1a1a2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calculator {
+  background: #16213e;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  width: 320px;
+}
+
+.display {
+  background: #0f3460;
+  color: #e94560;
+  font-size: 2.4rem;
+  font-family: "Consolas", monospace;
+  text-align: right;
+  padding: 20px 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  min-height: 64px;
+  word-break: break-all;
+  letter-spacing: 2px;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.calc-btn {
+  font-size: 1.3rem;
+  font-family: inherit;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #1a1a2e;
+  color: #eee;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.calc-btn:hover {
+  background: #2a2a4e;
+}
+
+.calc-btn:active {
+  transform: scale(0.95);
+}
+
+.calc-btn.op {
+  background: #e94560;
+  color: #fff;
+  font-weight: 700;
+}
+
+.calc-btn.op:hover {
+  background: #d63851;
+}
+
+.calc-btn.equal {
+  background: #533483;
+  color: #fff;
+  font-weight: 700;
+}
+
+.calc-btn.equal:hover {
+  background: #6b44a0;
+}
+
+.calc-btn.zero {
+  grid-column: span 1;
+}
